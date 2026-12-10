@@ -68,8 +68,12 @@ macro(bimg_parse_option NAME DOC)
 	list(APPEND BIMG_CONFIG_PARSE_OPTIONS "${NAME}")
 endmacro()
 
+bimg_parse_option(BIMG_CONFIG_PARSE_3DL "Enable 3DL parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_AVIF "Enable AVIF parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_BMP "Enable BMP parsing (empty uses bimg's default)")
+bimg_parse_option(BIMG_CONFIG_PARSE_CLF "Enable CLF parsing (empty uses bimg's default)")
+bimg_parse_option(BIMG_CONFIG_PARSE_CSP "Enable CSP parsing (empty uses bimg's default)")
+bimg_parse_option(BIMG_CONFIG_PARSE_CUBE "Enable CUBE parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_EXR "Enable EXR parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_GIF "Enable GIF parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_HDR "Enable HDR parsing (empty uses bimg's default)")
@@ -138,13 +142,13 @@ endif()
 include(FetchContent)
 
 FetchContent_Declare(
-	bx GIT_REPOSITORY https://github.com/bkaradzic/bx.git GIT_TAG c6b9a68aaf2e255c501aa4e334ae33e3e74a9b44
+	bx GIT_REPOSITORY https://github.com/bkaradzic/bx.git GIT_TAG 65b866cbbfca746c6b58ed65e4ca08d1aee90e2d
 )
 FetchContent_Declare(
-	bimg GIT_REPOSITORY https://github.com/bkaradzic/bimg.git GIT_TAG 38ceda5c7778228f976f75900623fb5923b49107
+	bimg GIT_REPOSITORY https://github.com/bkaradzic/bimg.git GIT_TAG 8ac8ecf85671fb4923bf8e4ca53c1af38563298a
 )
 FetchContent_Declare(
-	bgfx GIT_REPOSITORY https://github.com/bkaradzic/bgfx.git GIT_TAG aaa13c88f0bb70bdb51792972e4ba9c0ca33f46f
+	bgfx GIT_REPOSITORY https://github.com/bkaradzic/bgfx.git GIT_TAG 61b4c8ba29208d443000a970c15680b58a38b6e4
 )
 
 foreach(dep IN ITEMS bx bimg bgfx)
