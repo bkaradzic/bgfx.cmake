@@ -377,6 +377,8 @@ if(BGFX_BUILD_EXAMPLES)
 		52-layered
 		53-sky2
 		54-s2h
+		55-hdr10
+		56-clip
 	)
 
 	foreach(EXAMPLE ${BGFX_EXAMPLES})
